@@ -1,0 +1,91 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main background */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Center login card */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+}
+
+/* Login card */
+.login-card {
+    width: 450px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.login-card h2 {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+.form-label {
+    font-weight: bold;
+}
+
+/* Login button */
+.login-btn {
+    width: 100%;
+    background-color: #667eea;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.login-btn:hover {
+    background-color: #5369d5;
+    color: white;
+}
+
+/* Register link */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.register-link a {
+    color: #667eea;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .login-card {
+        width: 90%;
+        padding: 25px;
+    }
+}

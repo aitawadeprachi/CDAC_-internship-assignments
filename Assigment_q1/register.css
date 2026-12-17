@@ -1,0 +1,147 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Main Container */
+.register-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    padding: 20px;
+}
+
+/* Registration Card */
+.register-card {
+
+    width: 400px;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+/* Heading */
+.register-card h2 {
+
+    text-align: center;
+
+    font-weight: bold;
+
+    color: #333;
+
+}
+
+/* Subtitle */
+.subtitle {
+
+    text-align: center;
+
+    color: gray;
+
+    margin-bottom: 20px;
+
+}
+
+/* Form Labels */
+.form-label {
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+/* Input Fields */
+.form-control {
+
+    padding: 9px;
+
+    border-radius: 6px;
+
+}
+
+/* Register Button */
+.register-btn {
+
+    width: 100%;
+
+    background-color: #667eea;
+
+    color: white;
+
+    font-weight: bold;
+
+    padding: 10px;
+
+    margin-top: 5px;
+
+}
+
+/* Button Hover */
+.register-btn:hover {
+
+    background-color: #5369d5;
+
+    color: white;
+
+}
+
+/* Login Link */
+.login-link {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    margin-bottom: 0;
+
+}
+
+.login-link a {
+
+    color: #667eea;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+    .register-card {
+
+        width: 100%;
+
+        padding: 22px;
+
+    }
+
+}
